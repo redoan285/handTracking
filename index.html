@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HandConnect</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<video id="video" autoplay playsinline muted></video>
+<canvas id="canvas"></canvas>
+<aside>
+  <div><span>Hands detected</span><b id="hands">0</b></div>
+  <div><span>FPS</span><b id="fps">0</b></div>
+  <div><span>Gesture</span><b id="gesture">None</b></div>
+  <div><span>Spread</span><b id="spread">0%</b></div>
+</aside>
+<main id="start">
+  <h1>HandConnect</h1>
+  <p id="message">Show both hands to the camera to connect them with light.</p>
+  <button id="button">Start camera</button>
+</main>
+<script type="module" src="script.js"></script>
+</body>
+</html>
